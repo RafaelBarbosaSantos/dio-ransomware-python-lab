@@ -14,7 +14,7 @@ de ransomware em ambiente isolado, apenas com arquivos de teste.
 3. `python3 decrypter.py`
 
 ## Evidências
-Prints da criptografia e da restauração dos arquivos na pasta `images`.
+Prints da criptografia e da restauração dos arquivos neste respositório.
 
 ## O que aprendi
 Ransomware real usa criptografia forte e apaga os originais para exigir
